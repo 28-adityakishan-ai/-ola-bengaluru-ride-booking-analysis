@@ -1,0 +1,19 @@
+### Python Libraries
+
+The following Python libraries were used in this project:
+
+| Library | Purpose |
+|---|---|
+| Pandas | Data cleaning, manipulation and analysis |
+| NumPy | Numerical calculations |
+| Matplotlib | Data visualisation |
+| Seaborn | Statistical data visualisation |
+| Statsmodels | Multiple linear regression |
+| SQLite3 | SQL database operations |
+| Scikit-learn | Model evaluation metrics |
+| Warnings | Managing warning messages |
+
+Install the required libraries using:
+
+```bash
+pip install pandas numpy matplotlib seaborn statsmodels scikit-learn
