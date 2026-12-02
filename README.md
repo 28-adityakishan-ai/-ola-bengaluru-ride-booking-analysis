@@ -45,6 +45,8 @@ The dataset includes booking details, vehicle types, pickup and drop locations, 
 - **SQLite / SQL:** Database querying
 - **Google Colab:** Notebook development and execution
 - **GitHub:** Project documentation and version control
+kaggle notebook - https://www.kaggle.com/datasets/adityakishan2004/ola-bengaluru-business-analytics-report
+                  https://www.kaggle.com/datasets/adityakishan2004/ola-analysis-queries-sql-report
 
 ### 6. Project Structure
 
@@ -56,10 +58,6 @@ ola-bengaluru-ride-booking-analysis/
 │
 ├── data/
 │   └── data_dictionary.md
-
-kaggle notebook - https://www.kaggle.com/datasets/adityakishan2004/ola-bengaluru-business-analytics-report
-                  https://www.kaggle.com/datasets/adityakishan2004/ola-analysis-queries-sql-report
-
 │
 ├── notebooks/
 │   └── Ola_Bengaluru_Business_Analytics.ipynb
