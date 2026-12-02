@@ -56,6 +56,10 @@ ola-bengaluru-ride-booking-analysis/
 │
 ├── data/
 │   └── data_dictionary.md
+
+kaggle notebook - https://www.kaggle.com/datasets/adityakishan2004/ola-bengaluru-business-analytics-report
+                  https://www.kaggle.com/datasets/adityakishan2004/ola-analysis-queries-sql-report
+
 │
 ├── notebooks/
 │   └── Ola_Bengaluru_Business_Analytics.ipynb
